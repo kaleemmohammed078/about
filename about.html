@@ -1,0 +1,87 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <style>
+        body {
+            background-color: antiquewhite;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 40px;
+        }
+
+        /* Container to align three boxes in a row */
+        .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: stretch; /* makes all boxes equal height */
+            text-align: center;
+            gap: 20px;
+        }
+
+        /* Common box style */
+        .box {
+            background: white;
+            padding: 20px;
+            flex: 1;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .box img {
+            width: 150px;
+            margin: 0 auto 15px auto;
+            border-radius: 8px;
+        }
+
+        p {
+            line-height: 1.6;
+            font-style: italic;
+        }
+
+        strong {
+            display: block;
+            margin-bottom: 10px;
+            font-style: normal;
+        }
+    </style>
+</head>
+<body>
+    <h1>About Us</h1>
+
+    <div class="container">
+        <div class="box left">
+            <img src="Provide exceptional value" alt="Cement Logo">
+            <p><strong>Provide Exceptional Value</strong>
+                We believe in providing exceptional value. When we work together, everybody grows.
+            </p>
+        </div>
+
+        <div class="box center">
+            <img src="Care for people" alt="Bricks Logo">
+            <p><strong>Care for People</strong>
+                We believe in treating people right. This means we do everything we can to provide incredible customer support.
+                We care for and respect our customers and collaborators.
+            </p>
+        </div>
+
+        <div class="box right">
+            <img src="simple.png" alt="s">
+            <p><strong>Keep It Simple</strong>
+                In a world that is growing more complex every day, we believe that keeping things as simple as possible is key
+                to keeping people happy and productive.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
